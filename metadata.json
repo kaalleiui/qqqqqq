@@ -1,0 +1,8 @@
+{
+  "name": "Kaze no Oka — Stylized 3D Shader Showcase",
+  "description": "An interactive Three.js stylized anime landscape showcase featuring custom cel-shaded painterly shaders, wind-swept grass, coastal cove water, volumetric clouds, dynamic time-of-day lighting, and procedural 3D lightning effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
